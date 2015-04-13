@@ -8,4 +8,4 @@ Version 0.3-6
 
 Version 0.3
 
-[Version 0.2](../Release-Notes-%28Version-0.2%29)
+[Version 0.2](Release-Notes-%28Version-0.2%29)
