@@ -4,7 +4,7 @@ Version 0.4.1
 
 Version 0.4
 
-Version 0.3-6
+[Version 0.3-6](Release-Notes-%28Version-0.3-6%29)
 
 [Version 0.3](Release-Notes-%28Version-0.3%29)
 
