@@ -1,7 +1,7 @@
 ## Known Issues
  * Version 0.5.0
  * Version 0.4.1
- * Version 0.4
+ * [Version 0.4](Known-Issues-%28Version-0.4%29)
  * [Version 0.3](Known-Issues-%28Version-0.3%29)
  * [Version 0.2](Known-Issues-%28Version-0.2%29)
 
