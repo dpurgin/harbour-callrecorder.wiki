@@ -1,8 +1,8 @@
 Version 0.5.0
 
-Version 0.4.1
+[Version 0.4.1](Release-Notes--%28Version-0.4.1%29)
 
-[Version 0.4](Release-Notes--%28Version-0.4-6%29)
+[Version 0.4](Release-Notes--%28Version-0.4%29)
 
 [Version 0.3-6](Release-Notes-%28Version-0.3-6%29)
 
