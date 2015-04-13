@@ -1,1 +1,1 @@
-* Initial Release
+This is initial release.
