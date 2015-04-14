@@ -5,6 +5,8 @@
   - [Version 0.4](Release-Notes-%28Version-0.4%29)
   - [Version 0.3](Release-Notes-%28Version-0.3-6%29)
   - [Version 0.2](Release-Notes-%28Version-0.2%29)
+- [Installation](Installation)
+- [Usage](Usage)
 - [Known Issues and Troubleshooting](Known-Issues-and-Troubleshooting)
   - [Troubleshooting](Known-Issues-and-Troubleshooting#troubleshooting)
   - [Version 0.5.0](Known-Issues-%28Version-0.5.0%29)
