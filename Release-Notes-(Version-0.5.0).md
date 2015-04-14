@@ -9,9 +9,12 @@ New features:
 UI changes:
  * Recording details page shows contact name if able ([#11](../issues/11));
  * Settings menu with subpages;
- * "About" page moved to Settings;
+ * "About" page moved to Settings.
+
+Other: 
+ * Public [Transifex](https://www.transifex.com/projects/p/harbour-callrecorder/) project for translation.
 
 Planned for next release:
  * Search recordings by contact name or phone number;
  * Adding to black/white list by picking one or multiple contacts;
- * Research and maybe implement [#9](../issues/9): allowing user to decide whether save or delete call after recording
+ * Research and maybe implement [#9](../issues/9): allowing user to decide whether save or delete call after recording.
