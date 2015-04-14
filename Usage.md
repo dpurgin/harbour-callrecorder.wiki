@@ -29,6 +29,8 @@ This is a list of all the recordings made by the call recording daemon. Each lis
 
 Pull-down menu provides access to About, Settings and Select recordings pages.
 
+Long tap on an item to open its context menu. The item can be deleted or quickly added/removed to/from black/white list.
+
 ###Details Page
 
 This page allows to listen to the recording. Player is situated in the lower part of the page. If an error occurred, player is replaced with textual error description. The recording can be seeked through using the progress bar above the Play button.
