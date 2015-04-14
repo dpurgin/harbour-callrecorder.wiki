@@ -1,6 +1,10 @@
 New features:
  * Black list or white list operation mode. Allows to record or not to record calls to/from specific phone numbers ([#4](../issues/4));
- * Support for localizations. Full translation to Russian, partial translation to Italian by Yuri Bongiorno ([#12](../issues/12)).
+ * Support for localizations:
+   * Italian translation by Yuri Bongiorno ([#12](../issues/12));
+   * German translation by Wasilis Mandratzis-Walz;
+   * Greek translation by Wasilis Mandratzis-Walz;
+   * Russian translation by Dmitriy Purgin.
 
 UI changes:
  * Recording details page shows contact name if able ([#11](../issues/11));
