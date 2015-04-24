@@ -1,4 +1,6 @@
-Version 0.5.0
+[Version 0.5.1](Release-Notes--%28Version-0.5.1%29)
+
+[Version 0.5.0](Release-Notes--%28Version-0.5.0%29)
 
 [Version 0.4.1](Release-Notes--%28Version-0.4.1%29)
 
