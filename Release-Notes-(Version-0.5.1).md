@@ -1,5 +1,5 @@
 Translations updated (in alphabetical order):
-* **Chinese** (Taiwan) by hanhsuan;
+* **Chinese (Taiwan)** by hanhsuan;
 * **Czech** by Jozef Mlích;
 * **Finnish** by Jukka Aaltonen;
 * **French** by Jordi;
