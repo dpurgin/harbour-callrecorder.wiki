@@ -10,6 +10,7 @@
 - [Usage](Usage)
 - [Known Issues and Troubleshooting](Known-Issues-and-Troubleshooting)
   - [Troubleshooting](Known-Issues-and-Troubleshooting#troubleshooting)
+  - [Version 0.5.1](Known-Issues-%28Version-0.5.1%29)
   - [Version 0.5.0](Known-Issues-%28Version-0.5.0%29)
   - [Version 0.4.1](Known-Issues-%28Version-0.4%29)
   - [Version 0.4](Known-Issues-%28Version-0.4%29)
