@@ -1,0 +1,161 @@
+### AudioSettings
+
+The following strings appear as menu items for Sample rate combo box:
+
+    44.1 kHz
+    32 kHz
+    22.05 kHz
+    16 kHz
+    11.025 kHz
+    8 kHz
+
+44.1, 22.05 and 11.025 are floating point values, so they should contain your locale's decimal separator.
+
+### ContactPickerDialog
+
+The following strings appear as dialog buttons:
+
+    Accept
+    Cancel
+
+The following string is the same as the one in SailfishOS' People application:
+
+    No contacts available
+
+These strings should follow the translation given by Jolla if SailfishOS is localized to your language.
+
+### EventPage
+
+The following string appear in push-up menu:
+
+    Delete
+
+The following strings appear in pull-down menu:
+
+    Approve and store
+    Number is whitelisted
+    Number is blacklisted
+    Always record this number
+    Never record this number
+
+The following strings appear in remorse popup:
+ 
+    Recording %1
+    Not recording %1
+    Storing
+    Deleting
+
+### EventsDelegate
+
+The following strings appear in remorse item:
+
+    Storing
+    Deleting
+
+### EventsDelegateContent
+
+The following strings appear as recording status items:
+
+    Armed for recording
+    Recording in progress
+    Recording suspended
+    Waiting for approval
+
+### EventsDelegateMenu
+
+The following strings appear as menu items and labels:
+
+    Delete
+    Always record this number
+    Never record this number
+    Approve and store
+    Number is whitelisted
+    Number is blacklisted
+
+The following strings appear as remorse text for list item:
+
+    Recording %1
+    Not recording %1
+
+### EventsFilterDialog
+
+The following strings appear as dialog buttons:
+    
+    Accept
+    Cancel
+
+The following strings appear as time stamp filter elements:
+
+    Before
+    After
+    On
+
+The following string appears as text field placeholder and text field description for filtering by phone number:
+
+    Phone number
+
+### EventsPage
+
+The following strings appear as page headers in corresponding modes:
+
+    Filtered recordings
+    Select filtered recordings
+
+The following strings appear as pull-down menu items:
+
+    Filter
+    View recordings
+    Delete all
+    Delete all filtered
+
+The following string appears as empty list placeholder when filter is applied:
+
+    No recordings meet filter criteria
+
+The following strings appear as remorse text:
+
+    Deleting recordings
+    Deleting all filtered
+
+### PhoneNumbersListDialog
+
+The following string appears as a pull-down menu item:
+
+    Pick from contacts
+
+### Storage
+
+The following strings appear as section headers:
+
+    Storage limits
+    Approval for storage
+    
+The following strings appear as text in widgets:
+
+    Limit storage by size or age
+    By age
+    Custom age limit in days
+    By size
+    Custom size limit in MB
+    Require approval
+    If checked, an approval of storage will be shown after each recorded call
+
+The following strings appear as menu items for both limiting comboboxes:
+ 
+    no limit
+    custom
+
+The following strings appear as menu items for age limiting combobox:
+  
+    30 days
+    90 days
+    180 days
+    
+The following strings appear as menu items for size limiting combobox:
+
+    300 MB
+    500 MB
+    1 GB
+    3 GB
+    5 GB
+
