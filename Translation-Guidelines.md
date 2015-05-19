@@ -1,5 +1,7 @@
 ### AudioSettings
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/AudioSettings.png" width="25%"> 
+
 The following strings appear as menu items for Sample rate combo box:
 
     44.1 kHz
@@ -13,6 +15,8 @@ The following strings appear as menu items for Sample rate combo box:
 
 ### ContactPickerDialog
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/ContactPickerDialog.png" width="25%"> 
+
 The following strings appear as dialog buttons:
 
     Accept
@@ -25,6 +29,13 @@ The following string is the same as the one in SailfishOS' People application:
 These strings should follow the translation given by Jolla if SailfishOS is localized to your language.
 
 ### EventPage
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageApproval.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageBlacklisted.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageDelete.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageDeleting.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageNotRecording.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventPageStoring.png" width="25%"> 
 
 The following string appear in push-up menu:
 
@@ -47,12 +58,16 @@ The following strings appear in remorse popup:
 
 ### EventsDelegate
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsDelegateDeleting.png" width="25%"> 
+
 The following strings appear in remorse item:
 
     Storing
     Deleting
 
 ### EventsDelegateContent
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsDelegateMenu.png" width="25%"> 
 
 The following strings appear as recording status items:
 
@@ -62,6 +77,8 @@ The following strings appear as recording status items:
     Waiting for approval
 
 ### EventsDelegateMenu
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsDelegateMenu.png" width="25%"> 
 
 The following strings appear as menu items and labels:
 
@@ -79,6 +96,8 @@ The following strings appear as remorse text for list item:
 
 ### EventsFilterDialog
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsFilterDialog.png" width="25%"> 
+
 The following strings appear as dialog buttons:
     
     Accept
@@ -95,6 +114,9 @@ The following string appears as text field placeholder and text field descriptio
     Phone number
 
 ### EventsPage
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsPageFilteredSelection.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/EventsPageFilteredPlaceholder.png" width="25%"> 
 
 The following strings appear as page headers in corresponding modes:
 
@@ -119,11 +141,17 @@ The following strings appear as remorse text:
 
 ### PhoneNumbersListDialog
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/PhoneNumbersListDialogPullDownMenu.png" width="25%"> 
+
 The following string appears as a pull-down menu item:
 
     Pick from contacts
 
 ### Storage
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/Storage.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/StorageLimitAge.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/StorageLimitSize.png" width="25%"> 
 
 The following strings appear as section headers:
 
@@ -159,3 +187,18 @@ The following strings appear as menu items for size limiting combobox:
     3 GB
     5 GB
 
+### ApprovalDialog
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/Approval.png" width="25%"> 
+
+The following strings appear as description on approval dialog:
+
+    An incoming call was recorded
+    An outgoing call was recorded
+    A call was recorded
+
+The following strings appear on dialog buttons:
+
+    Store
+    Remove
+    Ask later
