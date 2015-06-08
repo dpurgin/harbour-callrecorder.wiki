@@ -19,6 +19,16 @@ Other notable changes:
  * All actions of list context menu are now available in push and pull menus on Details page (EventPage.qml);
  * DBus interfaces were refactored.
 
+#Usage Notes
+
+Recordings selection and mass removal are now implemented in the main recording list. The modes are switched by the corresponding pull menu item. All recordings meeting filter criteria may be removed in selection mode by the corresponding pull menu item. 
+
+Filtering by phone number works also with partial phone numbers. Starting, ending or middle digit sequences can be used to search. Search term is highlighted in filtered results.
+
+A .nomedia file is created automatically at storage location to prevent tracker from mining the recordings and displaying them in Media application. However, if the recordings already appear in Media, it might be needed to rebuild the media database using Sailfish Utililies (see Jolla Store) and reboot your phone (by Åke Engelbrektson, see [#24](../../issues/24)).
+
+UI application may close unexpectedly when changing UI language and quickly minimizing it with a gesture. 
+
 #Translators
 
 Thanks to these people the Call Recorder is available in different languages. Names and locale codes are listed in alphabetical order.
