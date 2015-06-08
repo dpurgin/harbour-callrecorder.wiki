@@ -1,6 +1,6 @@
 ##Requirements
 
-* SailfishOS 1.1 or later
+* SailfishOS 1.2 or later
 * Granted permission for installation of untrusted software (Settings -> Untrusted software) 
 
 ##Installation from OpenRepos
