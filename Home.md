@@ -1,7 +1,7 @@
 harbour-callrecorder
 ====================
 
-Native call recorder for Jolla's SailfishOS. The latest version is 0.5.1.
+Native call recorder for Jolla's SailfishOS. The latest version is 0.6.0.
 
 **This is application requires the latest SailfishOS update (update10, SailfishOS 1.1) or later**
 
