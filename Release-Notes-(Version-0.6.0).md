@@ -1,5 +1,3 @@
-**This page refers to the upcoming release version**
-
 #Overview
 
 New features:
