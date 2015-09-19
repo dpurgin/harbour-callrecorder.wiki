@@ -1,9 +1,3 @@
-**This page describes older version 0.5.1 and has not been updated yet**
-
-
-***
-
-
 The Call Recorder is designed for unattended usage. Once properly installed, it records every GSM call you make or receive with respect to white and black lists. The UI application doesn't need to be run to make this happen. The UI application is used to manage recorded calls and change recorder settings.
 
 ##Operation mode
