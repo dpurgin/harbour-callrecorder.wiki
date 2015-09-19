@@ -29,17 +29,31 @@ The recordings are initially encoded to FLAC, 32 kHz, mono, 16-bit LE, compressi
 
 This application is a front-end for accessing the recordings which were made since you got the recorder working, as well as making change to recorder settings.
 
-###Start page -- Recordings
+###Start page -- View and Select recordings
 
-This is a list of all the recordings made by the call recording daemon. Each list item contains call type marker (incoming/outgoing), caller/callee ID, date and time, recording duration and file size. Tap on item gets to Details page. 
+The start page contains a list of all the recordings. It has two modes: View and Select. The View mode allows to navigate through the recordings, open a recording and manipulate the recordings one by one. Each list item contains call type marker (incoming/outgoing), caller/callee ID, date and time, recording duration and file size. Tap on item gets to Details page. 
 
-Pull-down menu provides access to About, Settings and Select recordings pages.
+Pull-down menu provides access to Settings and Filter pages, page mode can be toggled between Select and View. 
 
 Long tap on an item to open its context menu. The item can be deleted or quickly added/removed to/from black/white list.
+
+Select mode disables going to the details but allows to select multiple recordings and remove them.  If the recordings are filtered, choosing 'Delete all' in this mode removes all the filtered recordings. 
+
+###Filter page
+
+Filter page contains four filters that can be activated at the same time. The first filter allows to filter the recordings by fully or partially entered phone number, as well as pick the full numbers from contacts. 
+
+The second one filters the recordings made on a specific date. 
+
+The third and fourth filters choose the recordings after and before a specific date, activated together they make it possible to choose all the recordings between two dates.
+
+If the recordings are filtered, choosing 'Delete all' on the start page in Select mode removes all the filtered recordings. 
 
 ###Details Page
 
 This page allows to listen to the recording. Player is situated in the lower part of the page. If an error occurred, player is replaced with textual error description. The recording can be seeked through using the progress bar above the Play button.
+
+Upper pulley menu allows to add/remove the number to/from black/white list. The lower pully menu allows to remove a recording.
 
 ###Settings Page
 
@@ -56,6 +70,15 @@ Choose either of two: black list or white list. Press on "Edit list" button to e
 **Storage**
 
 Type in save location or choose with a directory picker by pressing 'Browse' button. If location does not exist or is not writable, the text field is marked with red. After either browsing or typing in a new location, **press 'Save' button** to save it. If the old location contained recordings, they will be moved to the new location after 5 sec remorse. You may cancel this action but the old recordings won't be accessible from the UI. If the action was canceled accidentally, reset location to the old one, tap 'Save' and then set the new location again followed by tapping 'Save'.
+
+***Storage limits***
+
+The Call Recorder can automatically remove old recordings based on the size and/or age. There are predefined limits, as well as a custom user-defined limit can be used.
+
+***Approval for storage***
+The Call Recorder can ask for approval of storage after a call is made. A WLAN-like dialog will be shown with the information of a recording and buttons for making a decision: Save, Remove or Ask later. Tapping anywhere outside the dialog or waiting for 30 sec will automatically choose 'Ask later'. 
+
+If several recordings are waiting for approval, the dialog will be shown for every one of them starting from the latest.
 
 **Audio settings**
 
@@ -92,7 +115,3 @@ The dialog contains a toolbar at the bottom for convenient navigation and direct
 **About Page**
 
 Pretty self-explanatory. Click on the button at the bottom to view short license notice. Full license text is installed to `/usr/share/harbour-callrecorder/LICENSE`.
-
-###Select recordings Page
-
-Select recordings with a tap on a list item. Having items selected, you can make an action. Currently, the only supported action is remove. Choose 'Delete all' from the pulley menu to remove all the recordings, both selected and unselected.
