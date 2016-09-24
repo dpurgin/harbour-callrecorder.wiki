@@ -21,8 +21,18 @@ This feature of Call Recorder is available from version [0.7.1](https://dpurgin.
 
 Qt Linguist is included into [Qt SDK](https://www.qt.io/download-open-source). You may find a standalone version of Qt Linguist on the internet. 
 
+## App screenshots
+
+The following screenshots demonstrate the strings in-app, so that it should be more clear how to translate them
+
+### About 
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/About.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/AboutTranslators.png" width="25%"> 
+
 ### AudioSettings
 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/AudioSettings.png" width="25%"> 
 <img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/AudioSettings.png" width="25%"> 
 
 The following strings appear as menu items for Sample rate combo box:
@@ -35,6 +45,12 @@ The following strings appear as menu items for Sample rate combo box:
     8 kHz
 
 44.1, 22.05 and 11.025 are floating point values, so they should contain your locale's decimal separator.
+
+### Backup
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/Backup1.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/Backup2.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/BackupWorker.png" width="25%"> 
 
 ### ContactPickerDialog
 
@@ -50,6 +66,10 @@ The following string is the same as the one in SailfishOS' People application:
     No contacts available
 
 These strings should follow the translation given by Jolla if SailfishOS is localized to your language.
+
+### DatabaseRepairWorker
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/DatabaseRepairWorker.png" width="25%"> 
 
 ### EventPage
 
@@ -170,6 +190,15 @@ The following string appears as a pull-down menu item:
 
     Pick from contacts
 
+### Restore and RestoreWorker
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/Restore.png" width="25%"> 
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/RestoreWorker.png" width="25%"> 
+
+### Settings
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/Settings.png" width="25%"> 
+
 ### Storage
 
 <img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/Storage.png" width="25%"> 
@@ -209,6 +238,14 @@ The following strings appear as menu items for size limiting combobox:
     1 GB
     3 GB
     5 GB
+
+### UserInterface
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/UserInterface.png" width="25%"> 
+
+### Utilities 
+
+<img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/translations/Utilities.png" width="25%"> 
 
 ### ApprovalDialog
 
