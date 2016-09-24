@@ -1,3 +1,22 @@
+# Translation Guidelines
+
+The translation project is located at [Transifex](https://www.transifex.com/kzdpurgin/harbour-callrecorder/). Please register there and join the desired language team. Your request should be accepted automatically. 
+
+To test your translation in the app, you can upload the QM-file to your device to Documents folder and choose "User-defined" locale in app settings (see below).
+
+## Deploying test translation
+
+This feature of Call Recorder is available from version [0.7.1](https://dpurgin.github.io/) and allows the translators to test their translations within the app. 
+
+1. Download the TS file from Transifex clicking on the resource file and then selecting "Download for use" or "Download for translation"
+1. Open the TS file with Qt Linguist and produce a QM file using `File -> Release` or `File -> Release as...`
+1. Rename the file to `harbour-callrecorder-ui.qm` or `harbour-callrecorder-daemon.qm` depending on the resource you translate
+1. Upload the QM file to Documents folder on your device using either normal USB connection to computer or SSH. 
+1. Restart the UI app and go to `Settings -> User interface`. The locale list should contain `User-defined` if your QM file was detected in Documents. 
+1. Choose `User-defined` locale and restart the app
+
+Qt Linguist is included into [Qt SDK](https://www.qt.io/download-open-source). You may find a standalone version of Qt Linguist on the internet. 
+
 ### AudioSettings
 
 <img src="https://dpurgin.github.io/static/harbour-callrecorder/wiki/AudioSettings.png" width="25%"> 
