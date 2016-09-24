@@ -1,8 +1,8 @@
-# Translation Guidelines
-
 The translation project is located at [Transifex](https://www.transifex.com/kzdpurgin/harbour-callrecorder/). Please register there and join the desired language team. Your request should be accepted automatically. 
 
 To test your translation in the app, you can upload the QM-file to your device to Documents folder and choose "User-defined" locale in app settings (see below).
+
+Since version 0.7 the translations are ID-based and context is not tied to source code file names anymor. Please read "Developer comments" to each string, the context appears there now.
 
 ## Deploying test translation
 
