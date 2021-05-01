@@ -3,6 +3,8 @@ harbour-callrecorder
 
 A native call recorder for Jolla's SailfishOS. The latest version is 0.7.4.
 
+The latest RPM packages can be obtained at [openrepos](https://openrepos.net/content/dpurgin/call-recorder).
+
 ## Known Issues 
 
 * Phone book integration is not working anymore on Sailfish 4
